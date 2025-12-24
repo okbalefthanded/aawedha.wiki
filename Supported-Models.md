@@ -13,4 +13,4 @@
 | [MHLCNN](https://doi.org/10.1109/TCSII.2021.3091803) | SSVEP   |    ConvNet |
 | [SSVEPFormer](https://github.com/YuDongPan/DL_Classifier/blob/main/Model/SSVEPformer.py) | SSVEP   |   Transformer |
 | [SSVEPNET](https://doi.org/10.1088/1741-2552/ac8dc5) | SSVEP   |   CNN-LSTM |
-| [ThinkerInvarian (TIDNet)](https://github.com/SPOClab-ca/ThinkerInvariance)| Motor Imagery / ERP| ConvNet |
+| [ThinkerInvariance (TIDNet)](https://github.com/SPOClab-ca/ThinkerInvariance)| Motor Imagery / ERP| ConvNet |
